@@ -1,0 +1,13 @@
+requests
+pandas
+numpy
+geopandas
+shapely
+fiona
+pyproj
+sqlalchemy
+psycopg2-binary
+geoalchemy2
+selenium
+pyautogui
+python-dotenv
